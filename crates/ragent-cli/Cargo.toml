@@ -1,0 +1,30 @@
+[package]
+name = "ragent-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "ragent"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+async-trait.workspace = true
+chrono.workspace = true
+clap.workspace = true
+ragent-core = { path = "../ragent-core" }
+ragent-gui = { path = "../ragent-gui" }
+ragent-llm = { path = "../ragent-llm" }
+ragent-mcp = { path = "../ragent-mcp" }
+ragent-memory = { path = "../ragent-memory" }
+ragent-reflect = { path = "../ragent-reflect" }
+ragent-skills = { path = "../ragent-skills" }
+ragent-store = { path = "../ragent-store" }
+ragent-tools = { path = "../ragent-tools" }
+ragent-turn = { path = "../ragent-turn" }
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+toml.workspace = true
+

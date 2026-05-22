@@ -1,0 +1,11 @@
+[servers.example_stdio]
+transport = "stdio"
+command = "example-mcp-server"
+args = ["--stdio"]
+enabled = false
+
+[servers.example_http]
+transport = "http"
+url = "http://127.0.0.1:8765/mcp"
+enabled = false
+
